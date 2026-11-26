@@ -154,8 +154,8 @@ Structured repository of 300+ solved LeetCode and competitive programming proble
 </td>
 <td width="50%" valign="top">
 
-### 🌐 [Portfolio Website](https://github.com/ayushdwivedi-stack/Portfolio)
-Personal developer portfolio showcasing projects, skills, and work experience. Built with JavaScript for fast loading and clean presentation.
+### 🌐 [Portfolio Website](https://ayushdwivedi-stack.github.io/Portfolio/)
+Personal portfolio featuring software, AI, computer vision, backend, and embedded systems work.
 
 **Stack:** `JavaScript` `HTML5` `CSS3`
 
