@@ -11,7 +11,8 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ayushdwivedi--stack-181717?style=for-the-badge&logo=github)](https://github.com/ayushdwivedi-stack)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ayushdwivedi-stack)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ayush-dwivedi-28a2a5323/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-8A2BE2?style=for-the-badge&logo=safari)](https://ayushdwivedi-stack.github.io/Portfolio/#connect)
 [![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:ayushdwivedi8756326270@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-Download_PDF-2DA44E?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/ayushdwivedi-stack/resume/raw/main/Ayush_Dwivedi_Resume.pdf)
 
@@ -154,7 +155,7 @@ Structured repository of 300+ solved LeetCode and competitive programming proble
 </td>
 <td width="50%" valign="top">
 
-### 🌐 [Portfolio Website](https://ayushdwivedi-stack.github.io/Portfolio/)
+### 🌐 [Portfolio Website](https://ayushdwivedi-stack.github.io/Portfolio/#connect)
 Personal portfolio featuring software, AI, computer vision, backend, and embedded systems work.
 
 **Stack:** `JavaScript` `HTML5` `CSS3`
@@ -193,9 +194,9 @@ I'm actively seeking **remote internships** and **full-time SDE roles** globally
 
 If you're building something interesting in **backend systems**, **AI automation**, or **computer vision** — let's talk.
 
-| 📧 Email | 🔗 LinkedIn | 📄 Resume |
-|---|---|---|
-| ayushdwivedi8756326270@gmail.com | [linkedin.com/in/ayushdwivedi-stack](https://linkedin.com/in/ayushdwivedi-stack) | [Download PDF](https://github.com/ayushdwivedi-stack/resume/raw/main/Ayush_Dwivedi_Resume.pdf) |
+| 📧 Email | 🔗 LinkedIn | 🌐 Portfolio | 📄 Resume |
+|---|---|---|---|
+| ayushdwivedi8756326270@gmail.com | [Connect on LinkedIn](https://www.linkedin.com/in/ayush-dwivedi-28a2a5323/) | [Portfolio & Contact](https://ayushdwivedi-stack.github.io/Portfolio/#connect) | [Download PDF](https://github.com/ayushdwivedi-stack/resume/raw/main/Ayush_Dwivedi_Resume.pdf) |
 
 ---
 
