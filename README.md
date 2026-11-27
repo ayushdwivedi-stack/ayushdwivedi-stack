@@ -13,7 +13,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ayushdwivedi--stack-181717?style=for-the-badge&logo=github)](https://github.com/ayushdwivedi-stack)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ayush-dwivedi-28a2a5323/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-8A2BE2?style=for-the-badge&logo=safari)](https://ayushdwivedi-stack.github.io/Portfolio/#connect)
-[![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:ayushdwivedi8756326270@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:ayush.patternix@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-Download_PDF-2DA44E?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/ayushdwivedi-stack/resume/raw/main/Ayush_Dwivedi_Resume.pdf)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ayushdwivedi-stack&color=58a6ff&style=flat-square&label=Profile+Views)
@@ -196,7 +196,7 @@ If you're building something interesting in **backend systems**, **AI automation
 
 | 📧 Email | 🔗 LinkedIn | 🌐 Portfolio | 📄 Resume |
 |---|---|---|---|
-| ayushdwivedi8756326270@gmail.com | [Connect on LinkedIn](https://www.linkedin.com/in/ayush-dwivedi-28a2a5323/) | [Portfolio & Contact](https://ayushdwivedi-stack.github.io/Portfolio/#connect) | [Download PDF](https://github.com/ayushdwivedi-stack/resume/raw/main/Ayush_Dwivedi_Resume.pdf) |
+| ayush.patternix@gmail.com | [Connect on LinkedIn](https://www.linkedin.com/in/ayush-dwivedi-28a2a5323/) | [Portfolio & Contact](https://ayushdwivedi-stack.github.io/Portfolio/#connect) | [Download PDF](https://github.com/ayushdwivedi-stack/resume/raw/main/Ayush_Dwivedi_Resume.pdf) |
 
 ---
 
