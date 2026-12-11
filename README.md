@@ -27,6 +27,7 @@
 I'm a **Full-Stack Developer** and **AI Systems Engineer** passionate about building scalable backends, autonomous AI agents, and intelligent automation pipelines. I focus on writing clean, production-grade code and love the intersection of software engineering and machine learning.
 
 - 🔭 Currently building **AI-powered automation systems** using MCP Protocol, n8n, and LLM tool-calling
+- 🌍 Active open-source contributor across **Zulip**, **Learning Equality (Kolibri)**, **Valkey Admin**, **TraceRoot**, and **Flair**
 - 🌱 Deepening expertise in **distributed systems**, **real-time backends**, and **computer vision**
 - 💡 Interested in **US remote opportunities** — open to internships and full-time SDE roles
 - ⚡ Fun fact: I automate everything I do more than twice
