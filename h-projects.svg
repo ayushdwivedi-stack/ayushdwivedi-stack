@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64" role="img" aria-label="Projects">
+  <style>
+    .jp{font-family:'Noto Sans JP','Yu Gothic',Meiryo,sans-serif;font-size:26px;letter-spacing:8px;fill:#8a96e8}
+    .en{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:17px;fill:#7f89b8}
+    .bob{animation:bob 4s ease-in-out infinite;transform-origin:945px 42px}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+  </style>
+  <text class="jp" x="4" y="38">つくったもの</text>
+  <text class="en" x="218" y="38">Projects</text>
+  <path d="M356 36 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#6f7fe0" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <g class="bob">
+    <ellipse cx="945" cy="50" rx="34" ry="6" fill="#1f5a45" opacity=".85"/>
+    <g fill="#ff9fb8">
+      <ellipse cx="945" cy="36" rx="5" ry="13"/>
+      <ellipse cx="945" cy="36" rx="5" ry="13" transform="rotate(-35 945 46)"/>
+      <ellipse cx="945" cy="36" rx="5" ry="13" transform="rotate(35 945 46)"/>
+      <ellipse cx="945" cy="38" rx="4" ry="10" fill="#ffc6d6" transform="rotate(-70 945 46)" opacity=".8"/>
+      <ellipse cx="945" cy="38" rx="4" ry="10" fill="#ffc6d6" transform="rotate(70 945 46)" opacity=".8"/>
+    </g>
+    <circle cx="945" cy="44" r="2.2" fill="#ffe29a"/>
+  </g>
+</svg>

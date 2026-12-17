@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-label="Night scene with moon, constellation, Mount Fuji, torii gate and a bullet train">
+  <defs>
+    <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#090c18"/><stop offset="1" stop-color="#1a1d3a"/></linearGradient>
+    <linearGradient id="fj" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34406c"/><stop offset="1" stop-color="#12162b"/></linearGradient>
+    <radialGradient id="lg"><stop offset="0" stop-color="#ffd58a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd58a" stop-opacity="0"/></radialGradient>
+    <clipPath id="moonclip"><circle cx="150" cy="70" r="24"/></clipPath>
+    <style>
+      .t0{fill:#fff;animation:tw 3s ease-in-out infinite}
+      .t1{fill:#cfd8ff;animation:tw 4.4s ease-in-out infinite .7s}
+      .t2{fill:#fff;animation:tw 2.6s ease-in-out infinite 1.3s}
+      @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+      .boat{animation:rock 5s ease-in-out infinite;transform-origin:520px 196px}
+      @keyframes rock{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2deg) translateY(2px)}}
+      .flame{animation:fl 1.6s ease-in-out infinite;transform-origin:520px 178px}
+      @keyframes fl{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.15)}}
+    </style>
+  </defs>
+  <rect width="1000" height="230" fill="url(#sg)"/>
+  <g><circle class="t0" cx="339" cy="44" r="1.2"/><circle class="t1" cx="57" cy="24" r="1.6"/><circle class="t2" cx="104" cy="99" r="1.4"/><circle class="t0" cx="939" cy="135" r="1.0"/><circle class="t1" cx="96" cy="117" r="1.2"/><circle class="t2" cx="254" cy="29" r="1.4"/><circle class="t0" cx="68" cy="150" r="0.9"/><circle class="t1" cx="236" cy="21" r="1.4"/><circle class="t2" cx="414" cy="18" r="1.8"/><circle class="t0" cx="55" cy="148" r="1.7"/><circle class="t1" cx="304" cy="113" r="0.9"/><circle class="t2" cx="128" cy="84" r="1.4"/><circle class="t0" cx="706" cy="52" r="0.9"/><circle class="t1" cx="592" cy="54" r="1.2"/><circle class="t2" cx="568" cy="22" r="1.4"/><circle class="t0" cx="641" cy="58" r="1.3"/><circle class="t1" cx="552" cy="115" r="1.6"/><circle class="t2" cx="484" cy="122" r="1.2"/><circle class="t0" cx="262" cy="52" r="1.5"/><circle class="t1" cx="257" cy="26" r="1.4"/><circle class="t2" cx="545" cy="132" r="1.7"/><circle class="t0" cx="754" cy="120" r="1.1"/><circle class="t1" cx="82" cy="36" r="1.3"/><circle class="t2" cx="176" cy="93" r="1.0"/><circle class="t0" cx="508" cy="113" r="0.8"/><circle class="t1" cx="692" cy="25" r="1.6"/><circle class="t2" cx="594" cy="86" r="1.1"/><circle class="t0" cx="366" cy="133" r="1.4"/><circle class="t1" cx="475" cy="23" r="1.6"/><circle class="t2" cx="975" cy="75" r="1.3"/><circle class="t0" cx="688" cy="22" r="0.9"/><circle class="t1" cx="726" cy="85" r="1.4"/><circle class="t2" cx="705" cy="120" r="1.1"/><circle class="t0" cx="403" cy="94" r="0.8"/><circle class="t1" cx="480" cy="96" r="1.0"/><circle class="t2" cx="127" cy="132" r="0.9"/><circle class="t0" cx="794" cy="79" r="0.9"/><circle class="t1" cx="261" cy="107" r="1.2"/><circle class="t2" cx="900" cy="133" r="0.9"/><circle class="t0" cx="467" cy="108" r="1.3"/><circle class="t1" cx="912" cy="41" r="1.6"/><circle class="t2" cx="892" cy="146" r="1.1"/></g>
+  <!-- constellation -->
+  <g stroke="#9fb0ff" stroke-opacity=".4" fill="none"><polyline points="330,48 372,34 410,58 452,42 492,70 530,56"/></g>
+  <g fill="#dfe6ff"><circle cx="330" cy="48" r="2.2"/><circle cx="372" cy="34" r="2.2"/><circle cx="410" cy="58" r="2.2"/><circle cx="452" cy="42" r="2.2"/><circle cx="492" cy="70" r="2.2"/><circle cx="530" cy="56" r="2.2"/></g>
+  <!-- moon with slow phase -->
+  <circle cx="150" cy="70" r="54" fill="#fff6dd" opacity=".07"/>
+  <circle cx="150" cy="70" r="24" fill="#f6efd8"/>
+  <g clip-path="url(#moonclip)"><circle cx="150" cy="70" r="24" fill="#0f1230"><animate attributeName="cx" values="110;150;190;150;110" dur="40s" repeatCount="indefinite"/></circle></g>
+  <!-- shooting star -->
+  <line x1="0" y1="0" x2="60" y2="-16" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0"><animateTransform attributeName="transform" type="translate" values="620,20;820,-30" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.7;.78;.9;1" dur="9s" repeatCount="indefinite"/></line>
+  <!-- Fuji -->
+  <path d="M620 186 L770 62 Q800 40 830 40 Q860 40 890 62 L1000 186 Z" fill="url(#fj)"/>
+  <path d="M770 62 Q800 40 830 40 Q860 40 890 62 L876 72 L862 60 L848 78 L830 58 L814 78 L800 60 L786 74 Z" fill="#f2f0ff"/>
+  <!-- far hills -->
+  <path d="M0 186 L90 140 L170 170 L260 130 L360 176 L420 186 Z" fill="#161a36"/>
+  <!-- water -->
+  <rect y="186" width="1000" height="44" fill="#0b0e1d"/>
+  <g stroke="#6f7fe0" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round">
+    <line x1="60" y1="204" x2="130" y2="204"><animate attributeName="x1" values="60;44;60" dur="5s" repeatCount="indefinite"/></line>
+    <line x1="260" y1="214" x2="360" y2="214"><animate attributeName="x2" values="360;388;360" dur="6s" repeatCount="indefinite"/></line>
+    <line x1="640" y1="206" x2="760" y2="206"/><line x1="820" y1="216" x2="920" y2="216"><animate attributeName="x1" values="820;800;820" dur="7s" repeatCount="indefinite"/></line>
+  </g>
+  <!-- torii in the water -->
+  <g fill="#7b1f2f" transform="translate(330,118)">
+    <rect x="6" y="14" width="7" height="68"/><rect x="87" y="14" width="7" height="68"/>
+    <path d="M-6 14 Q50 4 106 14 L106 22 Q50 14 -6 22 Z"/>
+    <rect x="10" y="30" width="80" height="5"/>
+    <rect x="46" y="22" width="8" height="10"/>
+  </g>
+  <g fill="#7b1f2f" opacity=".25" transform="translate(330,264) scale(1,-1)"><rect x="6" y="14" width="7" height="40"/><rect x="87" y="14" width="7" height="40"/></g>
+  <!-- boat with lantern -->
+  <g class="boat">
+    <circle cx="520" cy="178" r="26" fill="url(#lg)" class="flame"/>
+    <path d="M488 196 Q520 212 552 196 L544 194 Q520 204 496 194 Z" fill="#0a0c18"/>
+    <rect x="518" y="172" width="4" height="22" fill="#0a0c18"/>
+    <circle cx="520" cy="176" r="4" fill="#ffd58a"/>
+  </g>
+  <!-- bullet train on far shore -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-260,0;1040,0" dur="11s" repeatCount="indefinite"/>
+    <path d="M0 176 L150 176 Q190 177 214 188 L214 190 L0 190 Z" fill="#f4f7ff"/>
+    <rect x="0" y="183" width="214" height="3" fill="#1e63d6"/>
+    <g fill="#3a4a78"><rect x="10" y="179" width="14" height="4"/><rect x="30" y="179" width="14" height="4"/><rect x="50" y="179" width="14" height="4"/><rect x="70" y="179" width="14" height="4"/><rect x="90" y="179" width="14" height="4"/><rect x="110" y="179" width="14" height="4"/><rect x="130" y="179" width="14" height="4"/></g>
+    <g stroke="#fff" stroke-opacity=".3" stroke-width="1.5"><line x1="-50" y1="180" x2="-6" y2="180"/><line x1="-70" y1="186" x2="-10" y2="186"/></g>
+  </g>
+  <rect y="190" width="1000" height="2" fill="#070913"/>
+  <!-- snow -->
+  <g fill="#fff" opacity=".85">
+    <circle cx="253" cy="-8" r="1.8"><animate attributeName="cy" values="-8;238" dur="7.9s" begin="7.3s" repeatCount="indefinite"/><animate attributeName="cx" values="253;278;253" dur="7.9s" begin="7.3s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="-8" r="1.8"><animate attributeName="cy" values="-8;238" dur="11.2s" begin="7.3s" repeatCount="indefinite"/><animate attributeName="cx" values="650;675;650" dur="11.2s" begin="7.3s" repeatCount="indefinite"/></circle>
+    <circle cx="275" cy="-8" r="1.8"><animate attributeName="cy" values="-8;238" dur="8.3s" begin="5.7s" repeatCount="indefinite"/><animate attributeName="cx" values="275;300;275" dur="8.3s" begin="5.7s" repeatCount="indefinite"/></circle>
+    <circle cx="416" cy="-8" r="1.9"><animate attributeName="cy" values="-8;238" dur="8.1s" begin="5.1s" repeatCount="indefinite"/><animate attributeName="cx" values="416;441;416" dur="8.1s" begin="5.1s" repeatCount="indefinite"/></circle>
+    <circle cx="769" cy="-8" r="1.1"><animate attributeName="cy" values="-8;238" dur="12.4s" begin="1.3s" repeatCount="indefinite"/><animate attributeName="cx" values="769;744;769" dur="12.4s" begin="1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="318" cy="-8" r="2.0"><animate attributeName="cy" values="-8;238" dur="12.8s" begin="2.2s" repeatCount="indefinite"/><animate attributeName="cx" values="318;343;318" dur="12.8s" begin="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="741" cy="-8" r="2.0"><animate attributeName="cy" values="-8;238" dur="10.0s" begin="5.8s" repeatCount="indefinite"/><animate attributeName="cx" values="741;766;741" dur="10.0s" begin="5.8s" repeatCount="indefinite"/></circle>
+    <circle cx="968" cy="-8" r="1.3"><animate attributeName="cy" values="-8;238" dur="9.6s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="cx" values="968;993;968" dur="9.6s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="232" cy="-8" r="1.4"><animate attributeName="cy" values="-8;238" dur="11.7s" begin="6.2s" repeatCount="indefinite"/><animate attributeName="cx" values="232;247;232" dur="11.7s" begin="6.2s" repeatCount="indefinite"/></circle>
+    <circle cx="441" cy="-8" r="1.7"><animate attributeName="cy" values="-8;238" dur="9.7s" begin="2.8s" repeatCount="indefinite"/><animate attributeName="cx" values="441;466;441" dur="9.7s" begin="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="608" cy="-8" r="1.4"><animate attributeName="cy" values="-8;238" dur="9.4s" begin="7.3s" repeatCount="indefinite"/><animate attributeName="cx" values="608;583;608" dur="9.4s" begin="7.3s" repeatCount="indefinite"/></circle>
+    <circle cx="886" cy="-8" r="1.4"><animate attributeName="cy" values="-8;238" dur="11.2s" begin="5.6s" repeatCount="indefinite"/><animate attributeName="cx" values="886;901;886" dur="11.2s" begin="5.6s" repeatCount="indefinite"/></circle>
+    <circle cx="564" cy="-8" r="2.2"><animate attributeName="cy" values="-8;238" dur="11.0s" begin="5.7s" repeatCount="indefinite"/><animate attributeName="cx" values="564;549;564" dur="11.0s" begin="5.7s" repeatCount="indefinite"/></circle>
+    <circle cx="658" cy="-8" r="2.1"><animate attributeName="cy" values="-8;238" dur="11.0s" begin="2.3s" repeatCount="indefinite"/><animate attributeName="cx" values="658;633;658" dur="11.0s" begin="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="503" cy="-8" r="2.1"><animate attributeName="cy" values="-8;238" dur="13.9s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="cx" values="503;478;503" dur="13.9s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="430" cy="-8" r="2.2"><animate attributeName="cy" values="-8;238" dur="7.1s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="cx" values="430;455;430" dur="7.1s" begin="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="903" cy="-8" r="1.2"><animate attributeName="cy" values="-8;238" dur="11.2s" begin="6.1s" repeatCount="indefinite"/><animate attributeName="cx" values="903;928;903" dur="11.2s" begin="6.1s" repeatCount="indefinite"/></circle>
+    <circle cx="745" cy="-8" r="1.8"><animate attributeName="cy" values="-8;238" dur="10.9s" begin="7.4s" repeatCount="indefinite"/><animate attributeName="cx" values="745;760;745" dur="10.9s" begin="7.4s" repeatCount="indefinite"/></circle>
+    <circle cx="527" cy="-8" r="1.4"><animate attributeName="cy" values="-8;238" dur="7.3s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="cx" values="527;502;527" dur="7.3s" begin="0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="624" cy="-8" r="1.7"><animate attributeName="cy" values="-8;238" dur="13.6s" begin="7.8s" repeatCount="indefinite"/><animate attributeName="cx" values="624;639;624" dur="13.6s" begin="7.8s" repeatCount="indefinite"/></circle>
+    <circle cx="635" cy="-8" r="1.4"><animate attributeName="cy" values="-8;238" dur="11.8s" begin="7.8s" repeatCount="indefinite"/><animate attributeName="cx" values="635;650;635" dur="11.8s" begin="7.8s" repeatCount="indefinite"/></circle>
+    <circle cx="331" cy="-8" r="1.5"><animate attributeName="cy" values="-8;238" dur="8.0s" begin="6.9s" repeatCount="indefinite"/><animate attributeName="cx" values="331;356;331" dur="8.0s" begin="6.9s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
