@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-label="Hire_Lens">
+  <title>ayushdwivedi-stack/Hire_Lens</title>
+  <rect x="0.5" y="0.5" width="899" height="107" rx="10" fill="#f8fafc" stroke="#d0d7de"/>
+  <text x="28" y="36" fill="#1f2328" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400">Hire_Lens</text>
+  <text x="872" y="35" text-anchor="end" fill="#0969da" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">AI · FastAPI · Next.js</text>
+  <text x="28" y="68" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Evidence-based ATS resume analyzer comparing resumes against job descriptions using</text>
+  <text x="28" y="88" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">PyMuPDF and local Ollama or OpenAI models.</text>
+</svg>

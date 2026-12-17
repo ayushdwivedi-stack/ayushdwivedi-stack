@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-label="DSA &amp; Problem Solving">
+  <title>ayushdwivedi-stack/dsa_practice</title>
+  <rect x="0.5" y="0.5" width="899" height="107" rx="10" fill="#11161f" stroke="#262c36"/>
+  <text x="28" y="36" fill="#e6edf3" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400">DSA &amp; Problem Solving</text>
+  <text x="872" y="35" text-anchor="end" fill="#79c0ff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">C++ · 300+ Solved</text>
+  <text x="28" y="68" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Structured C++ solutions across graphs, dynamic programming, trees, and greedy</text>
+  <text x="28" y="88" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">algorithms from 300+ coding problems.</text>
+</svg>

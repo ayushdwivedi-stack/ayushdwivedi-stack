@@ -1,0 +1,39 @@
+{
+  "username": "ayushdwivedi-stack",
+  "name": "Ayush Dwivedi",
+  "handle": "@ayushdwivedi-stack",
+  "tagline": "I build systems that think and hold up in production — from neural networks and distributed backends to AI developer tools.",
+  "portfolio": "https://ayushdwivedi-stack.github.io/Portfolio/#connect",
+  "portfolioHost": "ayushdwivedi-stack.github.io",
+  "mergedPrCount": "83+",
+  "projects": [
+    {
+      "slug": "hirelens",
+      "repo": "ayushdwivedi-stack/Hire_Lens",
+      "title": "Hire_Lens",
+      "tag": "AI · FastAPI · Next.js",
+      "description": "Evidence-based ATS resume analyzer comparing resumes against job descriptions using PyMuPDF and local Ollama or OpenAI models."
+    },
+    {
+      "slug": "wafer",
+      "repo": "ayushdwivedi-stack/wafer-defect-detection",
+      "title": "Wafer Defect Detection",
+      "tag": "PyTorch · OpenCV · CNN",
+      "description": "Deep learning pipeline that classifies semiconductor wafer map defects automatically for manufacturing quality control."
+    },
+    {
+      "slug": "backend",
+      "repo": "ayushdwivedi-stack/Backend_project",
+      "title": "Backend API Architecture",
+      "tag": "Node.js · Express · MongoDB",
+      "description": "Production-structured REST API backend with JWT authentication, modular middleware, and clean MVC separation."
+    },
+    {
+      "slug": "dsa",
+      "repo": "ayushdwivedi-stack/dsa_practice",
+      "title": "DSA & Problem Solving",
+      "tag": "C++ · 300+ Solved",
+      "description": "Structured C++ solutions across graphs, dynamic programming, trees, and greedy algorithms from 300+ coding problems."
+    }
+  ]
+}
