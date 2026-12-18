@@ -26,7 +26,7 @@ Focused on backend systems, AI agents, computer vision, and developer tooling. O
 Contributing across **Zulip**, **Learning Equality (Kolibri)**, **Valkey Admin**, **RedisVL**, **Flair**, **TraceRoot**, **Flisk CLI**, and **AWS Powertools** — shipping bug fixes, Redis Cluster support, test hardening, and CLI/tooling improvements.
 
 <p>
-  <a href="https://github.com/search?q=is%3Apr+author%3Aayushdwivedi-stack+is%3Amerged+-user%3Aayushdwivedi-stack&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayushdwivedi-stack/ayushdwivedi-stack/main/assets/chip--merged-dark.svg"><img src="https://raw.githubusercontent.com/ayushdwivedi-stack/ayushdwivedi-stack/main/assets/chip--merged-light.svg" alt="83+ merged PRs" height="30"></picture></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Aayushdwivedi-stack+is%3Amerged+-user%3Aayushdwivedi-stack&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayushdwivedi-stack/ayushdwivedi-stack/main/assets/chip--merged-dark.svg"><img src="https://raw.githubusercontent.com/ayushdwivedi-stack/ayushdwivedi-stack/main/assets/chip--merged-light.svg" alt="all merged PRs" height="30"></picture></a>
 </p>
 
 <p>

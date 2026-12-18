@@ -5,7 +5,8 @@
   "tagline": "I build systems that think and hold up in production — from neural networks and distributed backends to AI developer tools.",
   "portfolio": "https://ayushdwivedi-stack.github.io/Portfolio/#connect",
   "portfolioHost": "ayushdwivedi-stack.github.io",
-  "mergedPrCount": "83+",
+  "ossSubtitle": "upstream contributions",
+  "mergedChipLabel": "all merged PRs →",
   "projects": [
     {
       "slug": "hirelens",

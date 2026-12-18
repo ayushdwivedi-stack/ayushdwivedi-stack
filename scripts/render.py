@@ -202,7 +202,7 @@ def main() -> None:
             encoding="utf-8",
         )
         (ASSETS / f"label-oss-{variant}.svg").write_text(
-            render_label("Open Source", f"{CONFIG['mergedPrCount']} merged PRs", variant),
+            render_label("Open Source", CONFIG["ossSubtitle"], variant),
             encoding="utf-8",
         )
         (ASSETS / f"footer-{variant}.svg").write_text(render_footer(variant), encoding="utf-8")
@@ -213,7 +213,7 @@ def main() -> None:
 
     for variant in ("dark", "light"):
         (ASSETS / f"chip--merged-{variant}.svg").write_text(
-            render_chip(f"{CONFIG['mergedPrCount']} merged PRs →", variant),
+            render_chip(CONFIG["mergedChipLabel"], variant),
             encoding="utf-8",
         )
 
@@ -247,7 +247,7 @@ Focused on backend systems, AI agents, computer vision, and developer tooling. O
 Contributing across **Zulip**, **Learning Equality (Kolibri)**, **Valkey Admin**, **RedisVL**, **Flair**, **TraceRoot**, **Flisk CLI**, and **AWS Powertools** — shipping bug fixes, Redis Cluster support, test hardening, and CLI/tooling improvements.
 
 <p>
-  <a href="https://github.com/search?q=is%3Apr+author%3A{CONFIG['username']}+is%3Amerged+-user%3A{CONFIG['username']}&type=pullrequests">{picture_tag("chip--merged", f"{CONFIG['mergedPrCount']} merged PRs", has_narrow=False, height=30)}</a>
+  <a href="https://github.com/search?q=is%3Apr+author%3A{CONFIG['username']}+is%3Amerged+-user%3A{CONFIG['username']}&type=pullrequests">{picture_tag("chip--merged", "all merged PRs", has_narrow=False, height=30)}</a>
 </p>
 
 <p>
